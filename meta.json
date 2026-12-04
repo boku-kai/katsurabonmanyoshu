@@ -1,0 +1,148 @@
+{
+ "id": "w115",
+ "repo": "katsurabonmanyoshu",
+ "repository": "https://github.com/boku-kai/katsurabonmanyoshu",
+ "title": "桂本万葉集",
+ "writer": "伝源兼行",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toganoo_Gire_by_Minamoto_Kaneyuki_(Nomura_Art_Museum).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Toganoo_Gire_by_Minamoto_Kaneyuki_%28Nomura_Art_Museum%29.jpg",
+   "width": 2345,
+   "height": 2271,
+   "license": "Public domain",
+   "artist": "Minamoto Kaneyuki 源兼行",
+   "credit": "https://www.google.com/culturalinstitute/asset-viewer/detached-segment-of-the-poem-scroll-known-as-togano-o-gire/9AG0GYpRUZEUgQ",
+   "description": "Toganoo Gire by Minamoto Kaneyuki, Nomura Art Museum, Kyoto, Kyoto, Japan",
+   "date": "Heian period (794-1185)"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toganoo-gire_(Gotoh_Museum).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Toganoo-gire_%28Gotoh_Museum%29.jpg",
+   "width": 1280,
+   "height": 2459,
+   "license": "Public domain",
+   "artist": "Minamoto no Shitagō 源順 (911–983) (attributed)",
+   "credit": "https://www.gotoh-museum.or.jp/2020/10/04/08-010/",
+   "description": "Toganoo-gire, detached section of Katsura-bon (manuscript of Man'yōshū), Gotoh Museum, Tokyo, Japan; two poems from Book 4 (640 &amp; 641)",
+   "date": "C11"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toganoo-gire_(Miho_Museum).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Toganoo-gire_%28Miho_Museum%29.jpg",
+   "width": 355,
+   "height": 589,
+   "license": "Public domain",
+   "artist": "C11 calligrapher (Minamoto no Kaneyuki 源兼行 ?)",
+   "credit": "https://www.miho.jp/booth/html/artcon/00001964.htm",
+   "description": "Toganoo-gire, detached section of Katsura-bon (manuscript of Man'yōshū), Miho Museum, Kōka, Shiga Prefecture, Japan",
+   "date": "C11"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toganoo-gire_(Tokyo_National_Museum).jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Toganoo-gire_%28Tokyo_National_Museum%29.jpg",
+   "width": 972,
+   "height": 1405,
+   "license": "Public domain",
+   "artist": "Minamoto no Shitagō 源順 (911–983) (attributed)",
+   "credit": "https://bunka.nii.ac.jp/heritages/detail/206477",
+   "description": "Toganoo-gire, detached section of Katsura-bon (manuscript of Man'yōshū); at Tokyo National Museum",
+   "date": "mid-Heian period (C10?)"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%BA%90%E9%A0%86_%E9%8E%8C%E5%80%89%E5%88%87%EF%BC%88%E6%A0%82%E5%B0%BE%E5%88%87%EF%BC%89_%E6%A1%82%E6%9C%AC%E4%B8%87%E8%91%89%E9%9B%86.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E6%BA%90%E9%A0%86_%E9%8E%8C%E5%80%89%E5%88%87%EF%BC%88%E6%A0%82%E5%B0%BE%E5%88%87%EF%BC%89_%E6%A1%82%E6%9C%AC%E4%B8%87%E8%91%89%E9%9B%86.png",
+   "width": 392,
+   "height": 647,
+   "license": "Public domain",
+   "artist": "源順",
+   "credit": "https://dl.ndl.go.jp/pid/2526452/1/103",
+   "description": "源順 鎌倉切（栂尾切） 桂本万葉集",
+   "date": "1969-06-20"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/030.jpg",
+     "thumb": "ndl/1017892/thumbs/030.jpg",
+     "frame": 30,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000030",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      700,
+      430,
+      1100,
+      1650
+     ]
+    },
+    {
+     "file": "ndl/1017892/images/031.jpg",
+     "thumb": "ndl/1017892/thumbs/031.jpg",
+     "frame": 31,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000031",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      672,
+      480,
+      1160,
+      1496
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1141978",
+   "title": "友鏡",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1141978",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1141978/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1141978/images/006.jpg",
+     "thumb": "ndl/1141978/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1141978/R0000006",
+     "width": 3566,
+     "height": 2768,
+     "rect": [
+      776,
+      491,
+      736,
+      1963
+     ]
+    }
+   ]
+  }
+ ]
+}
