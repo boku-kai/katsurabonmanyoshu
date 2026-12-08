@@ -1,0 +1,25 @@
+{
+ "id": "w115",
+ "title": "桂本万葉集",
+ "yomi": "かつらぼんまんようしゅう",
+ "aliases": [],
+ "writer": "伝源兼行",
+ "writerYomi": "でん みなもとのかねゆき",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "桂本万葉集 (原本と臨書)",
+   "kind": "",
+   "holder": "",
+   "source": "tomokagami",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1141978_友鏡.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
